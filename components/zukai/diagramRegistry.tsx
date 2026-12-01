@@ -31,6 +31,9 @@ import { ikkyu1KankyoDiagrams } from './ikkyu1KankyoDiagrams';
 import { ikkyu1HokiDiagrams } from './ikkyu1HokiDiagrams';
 import { ikkyu1KozoDiagrams } from './ikkyu1KozoDiagrams';
 import { ikkyu1SekouDiagrams } from './ikkyu1SekouDiagrams';
+import { kikenbutsuButsuriDiagrams } from './kikenbutsuButsuriDiagrams';
+import { kikenbutsuHoreiDiagrams } from './kikenbutsuHoreiDiagrams';
+import { kikenbutsuSeishitsuDiagrams } from './kikenbutsuSeishitsuDiagrams';
 
 const GasSteps = Steps;
 
@@ -1650,6 +1653,11 @@ const REGISTRY: Record<string, () => React.ReactNode> = {
   ...ikkyu1HokiDiagrams,
   ...ikkyu1KozoDiagrams,
   ...ikkyu1SekouDiagrams,
+
+  // ===== 危険物取扱者乙4 =====
+  ...kikenbutsuButsuriDiagrams,
+  ...kikenbutsuHoreiDiagrams,
+  ...kikenbutsuSeishitsuDiagrams,
 };
 
 export function getDiagram(questionId: string): React.ReactNode | null {
