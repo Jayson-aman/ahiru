@@ -26,6 +26,11 @@ import {
   BuriedPipe, PressureLossFactors, StaticElectricity, CathodicProtection,
   BulkSupply, PumpCurve, SurgingCurve, GasDensityDrift, VesselParts,
 } from './GasSvg';
+import { ikkyu1KeikakuDiagrams } from './ikkyu1KeikakuDiagrams';
+import { ikkyu1KankyoDiagrams } from './ikkyu1KankyoDiagrams';
+import { ikkyu1HokiDiagrams } from './ikkyu1HokiDiagrams';
+import { ikkyu1KozoDiagrams } from './ikkyu1KozoDiagrams';
+import { ikkyu1SekouDiagrams } from './ikkyu1SekouDiagrams';
 
 const GasSteps = Steps;
 
@@ -1638,6 +1643,13 @@ const REGISTRY: Record<string, () => React.ReactNode> = {
       />
     )
   ),
+
+  // ===== 一級建築士 =====
+  ...ikkyu1KeikakuDiagrams,
+  ...ikkyu1KankyoDiagrams,
+  ...ikkyu1HokiDiagrams,
+  ...ikkyu1KozoDiagrams,
+  ...ikkyu1SekouDiagrams,
 };
 
 export function getDiagram(questionId: string): React.ReactNode | null {
