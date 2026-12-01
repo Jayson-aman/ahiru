@@ -48,6 +48,10 @@ import { fpAssetDiagrams } from './fpAssetDiagrams';
 import { fpTaxDiagrams } from './fpTaxDiagrams';
 import { fpEstateDiagrams } from './fpEstateDiagrams';
 import { fpInheritanceDiagrams } from './fpInheritanceDiagrams';
+import { nikkyuKeikakuDiagrams } from './nikkyuKeikakuDiagrams';
+import { nikkyuHokiDiagrams } from './nikkyuHokiDiagrams';
+import { nikkyuKozoDiagrams } from './nikkyuKozoDiagrams';
+import { nikkyuSekouDiagrams } from './nikkyuSekouDiagrams';
 
 const GasSteps = Steps;
 
@@ -1692,6 +1696,12 @@ const REGISTRY: Record<string, () => React.ReactNode> = {
   ...fpTaxDiagrams,
   ...fpEstateDiagrams,
   ...fpInheritanceDiagrams,
+
+  // ===== 二級建築士 =====
+  ...nikkyuKeikakuDiagrams,
+  ...nikkyuHokiDiagrams,
+  ...nikkyuKozoDiagrams,
+  ...nikkyuSekouDiagrams,
 };
 
 export function getDiagram(questionId: string): React.ReactNode | null {
