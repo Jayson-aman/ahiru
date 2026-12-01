@@ -42,6 +42,12 @@ import { denki2RironDiagrams } from './denki2RironDiagrams';
 import { denki2HaisenDiagrams } from './denki2HaisenDiagrams';
 import { denki2KikiDiagrams } from './denki2KikiDiagrams';
 import { denki2HokiDiagrams } from './denki2HokiDiagrams';
+import { fpLifeDiagrams } from './fpLifeDiagrams';
+import { fpRiskDiagrams } from './fpRiskDiagrams';
+import { fpAssetDiagrams } from './fpAssetDiagrams';
+import { fpTaxDiagrams } from './fpTaxDiagrams';
+import { fpEstateDiagrams } from './fpEstateDiagrams';
+import { fpInheritanceDiagrams } from './fpInheritanceDiagrams';
 
 const GasSteps = Steps;
 
@@ -1678,6 +1684,14 @@ const REGISTRY: Record<string, () => React.ReactNode> = {
   ...denki2HaisenDiagrams,
   ...denki2KikiDiagrams,
   ...denki2HokiDiagrams,
+
+  // ===== FP試験 =====
+  ...fpLifeDiagrams,
+  ...fpRiskDiagrams,
+  ...fpAssetDiagrams,
+  ...fpTaxDiagrams,
+  ...fpEstateDiagrams,
+  ...fpInheritanceDiagrams,
 };
 
 export function getDiagram(questionId: string): React.ReactNode | null {
