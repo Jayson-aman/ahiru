@@ -52,6 +52,13 @@ import { nikkyuKeikakuDiagrams } from './nikkyuKeikakuDiagrams';
 import { nikkyuHokiDiagrams } from './nikkyuHokiDiagrams';
 import { nikkyuKozoDiagrams } from './nikkyuKozoDiagrams';
 import { nikkyuSekouDiagrams } from './nikkyuSekouDiagrams';
+import { kenchikuIppanDiagrams } from './kenchikuIppanDiagrams';
+import { kenchikuKuchoDiagrams } from './kenchikuKuchoDiagrams';
+import { kenchikuKyuhaisuiDiagrams } from './kenchikuKyuhaisuiDiagrams';
+import { kenchikuDenkiDiagrams } from './kenchikuDenkiDiagrams';
+import { kenchikuHokiDiagrams } from './kenchikuHokiDiagrams';
+import { kenchikuHokiDiagramsGenerated } from './kenchikuHokiDiagramsGenerated';
+import { kenchikuBousaiDiagrams } from './kenchikuBousaiDiagrams';
 
 const GasSteps = Steps;
 
@@ -1702,6 +1709,15 @@ const REGISTRY: Record<string, () => React.ReactNode> = {
   ...nikkyuHokiDiagrams,
   ...nikkyuKozoDiagrams,
   ...nikkyuSekouDiagrams,
+
+  // ===== 建築設備士 =====
+  ...kenchikuIppanDiagrams,
+  ...kenchikuKuchoDiagrams,
+  ...kenchikuKyuhaisuiDiagrams,
+  ...kenchikuDenkiDiagrams,
+  ...kenchikuHokiDiagrams,
+  ...kenchikuHokiDiagramsGenerated,
+  ...kenchikuBousaiDiagrams,
 };
 
 export function getDiagram(questionId: string): React.ReactNode | null {
