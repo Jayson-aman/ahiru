@@ -490,7 +490,7 @@ export const denki2HaisenDiagrams: Record<string, () => React.ReactNode> = {
   // ===== 分岐回路の種類(電線太さ・遮断器・コンセントの組合せ、超頻出) =====
   ...entry([
     'd2-q-ha-084', 'd2-q-ha-085', 'd2-q-ha-086', 'd2-q-ha-087', 'd2-q-ha-088',
-    'd2-q-ha-089', 'd2-q-ha-090', 'd2-q-ha-111', 'd2-q-ha-112', 'd2-q-ha-119', 'd2-q-ha-120',
+    'd2-q-ha-089', 'd2-q-ha-090',
   ], () => (
     <SpecTable
       title="分岐回路の種類(電線太さ・遮断器・コンセント)"
