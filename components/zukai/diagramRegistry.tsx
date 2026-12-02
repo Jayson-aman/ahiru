@@ -94,6 +94,10 @@ import { kankojiKuchoDiagrams } from './kankojiKuchoDiagrams';
 import { kankojiEiseiDiagrams } from './kankojiEiseiDiagrams';
 import { kankojiSekouDiagrams } from './kankojiSekouDiagrams';
 import { kankojiHokiDiagrams } from './kankojiHokiDiagrams';
+import { denkisekouRironDiagrams } from './denkisekouRironDiagrams';
+import { denkisekouSetsubiDiagrams } from './denkisekouSetsubiDiagrams';
+import { denkisekouSekouDiagrams } from './denkisekouSekouDiagrams';
+import { denkisekouHokiDiagrams } from './denkisekouHokiDiagrams';
 
 const GasSteps = Steps;
 
@@ -1800,6 +1804,12 @@ const REGISTRY: Record<string, () => React.ReactNode> = {
   ...kankojiEiseiDiagrams,
   ...kankojiSekouDiagrams,
   ...kankojiHokiDiagrams,
+
+  // ===== 1級電気工事施工管理技士 =====
+  ...denkisekouRironDiagrams,
+  ...denkisekouSetsubiDiagrams,
+  ...denkisekouSekouDiagrams,
+  ...denkisekouHokiDiagrams,
 };
 
 export function getDiagram(questionId: string): React.ReactNode | null {
