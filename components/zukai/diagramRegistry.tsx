@@ -65,6 +65,14 @@ import { kyusuiKeikakuDiagrams } from './kyusuiKeikakuDiagrams';
 import { kyusuiKohoDiagrams } from './kyusuiKohoDiagrams';
 import { kyusuiKozoDiagrams } from './kyusuiKozoDiagrams';
 import { kyusuiSekokanDiagrams } from './kyusuiSekokanDiagrams';
+import { shoboHoreikDiagrams } from './shoboHoreikDiagrams';
+import { shoboHoreirDiagrams } from './shoboHoreirDiagrams';
+import { shoboKikakuDiagrams } from './shoboKikakuDiagrams';
+import { shoboKisokDiagrams } from './shoboKisokDiagrams';
+import { shoboKisodDiagrams } from './shoboKisodDiagrams';
+import { shoboKozodDiagrams } from './shoboKozodDiagrams';
+import { shoboKozokDiagrams } from './shoboKozokDiagrams';
+import { shoboJitsugiDiagrams } from './shoboJitsugiDiagrams';
 
 const GasSteps = Steps;
 
@@ -1732,6 +1740,16 @@ const REGISTRY: Record<string, () => React.ReactNode> = {
   ...kyusuiKohoDiagrams,
   ...kyusuiKozoDiagrams,
   ...kyusuiSekokanDiagrams,
+
+  // ===== 消防設備士甲種 =====
+  ...shoboHoreikDiagrams,
+  ...shoboHoreirDiagrams,
+  ...shoboKikakuDiagrams,
+  ...shoboKisokDiagrams,
+  ...shoboKisodDiagrams,
+  ...shoboKozodDiagrams,
+  ...shoboKozokDiagrams,
+  ...shoboJitsugiDiagrams,
 };
 
 export function getDiagram(questionId: string): React.ReactNode | null {
