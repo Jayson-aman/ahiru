@@ -89,6 +89,11 @@ import { sekokanKenchikugakuDiagrams } from './sekokanKenchikugakuDiagrams';
 import { sekokanSekouDiagrams } from './sekokanSekouDiagrams';
 import { sekokanKanriDiagrams } from './sekokanKanriDiagrams';
 import { sekokanHokiDiagrams } from './sekokanHokiDiagrams';
+import { kankojiGenronDiagrams } from './kankojiGenronDiagrams';
+import { kankojiKuchoDiagrams } from './kankojiKuchoDiagrams';
+import { kankojiEiseiDiagrams } from './kankojiEiseiDiagrams';
+import { kankojiSekouDiagrams } from './kankojiSekouDiagrams';
+import { kankojiHokiDiagrams } from './kankojiHokiDiagrams';
 
 const GasSteps = Steps;
 
@@ -1788,6 +1793,13 @@ const REGISTRY: Record<string, () => React.ReactNode> = {
   ...sekokanSekouDiagrams,
   ...sekokanKanriDiagrams,
   ...sekokanHokiDiagrams,
+
+  // ===== 1級管工事施工管理技士 =====
+  ...kankojiGenronDiagrams,
+  ...kankojiKuchoDiagrams,
+  ...kankojiEiseiDiagrams,
+  ...kankojiSekouDiagrams,
+  ...kankojiHokiDiagrams,
 };
 
 export function getDiagram(questionId: string): React.ReactNode | null {
