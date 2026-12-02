@@ -85,6 +85,10 @@ import { mansionMinpoDiagrams } from './mansionMinpoDiagrams';
 import { mansionSetsubiDiagrams } from './mansionSetsubiDiagrams';
 import { mansionTekiseikaDiagrams } from './mansionTekiseikaDiagrams';
 import { mansionUneiDiagrams } from './mansionUneiDiagrams';
+import { sekokanKenchikugakuDiagrams } from './sekokanKenchikugakuDiagrams';
+import { sekokanSekouDiagrams } from './sekokanSekouDiagrams';
+import { sekokanKanriDiagrams } from './sekokanKanriDiagrams';
+import { sekokanHokiDiagrams } from './sekokanHokiDiagrams';
 
 const GasSteps = Steps;
 
@@ -1778,6 +1782,12 @@ const REGISTRY: Record<string, () => React.ReactNode> = {
   ...mansionSetsubiDiagrams,
   ...mansionTekiseikaDiagrams,
   ...mansionUneiDiagrams,
+
+  // ===== 1級建築施工管理技士 =====
+  ...sekokanKenchikugakuDiagrams,
+  ...sekokanSekouDiagrams,
+  ...sekokanKanriDiagrams,
+  ...sekokanHokiDiagrams,
 };
 
 export function getDiagram(questionId: string): React.ReactNode | null {
