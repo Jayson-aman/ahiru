@@ -102,6 +102,10 @@ import { kikaisekouDobokuDiagrams } from './kikaisekouDobokuDiagrams';
 import { kikaisekouKikaiDiagrams } from './kikaisekouKikaiDiagrams';
 import { kikaisekouSekouDiagrams } from './kikaisekouSekouDiagrams';
 import { kikaisekouHokiDiagrams } from './kikaisekouHokiDiagrams';
+import { dobokusekouDobokuDiagrams } from './dobokusekouDobokuDiagrams';
+import { dobokusekouSenmonDiagrams } from './dobokusekouSenmonDiagrams';
+import { dobokusekouKanriDiagrams } from './dobokusekouKanriDiagrams';
+import { dobokusekouHokiDiagrams } from './dobokusekouHokiDiagrams';
 
 const GasSteps = Steps;
 
@@ -1820,6 +1824,12 @@ const REGISTRY: Record<string, () => React.ReactNode> = {
   ...kikaisekouKikaiDiagrams,
   ...kikaisekouSekouDiagrams,
   ...kikaisekouHokiDiagrams,
+
+  // ===== 1級土木施工管理技士 =====
+  ...dobokusekouDobokuDiagrams,
+  ...dobokusekouSenmonDiagrams,
+  ...dobokusekouKanriDiagrams,
+  ...dobokusekouHokiDiagrams,
 };
 
 export function getDiagram(questionId: string): React.ReactNode | null {
