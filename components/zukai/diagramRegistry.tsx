@@ -73,6 +73,12 @@ import { shoboKisodDiagrams } from './shoboKisodDiagrams';
 import { shoboKozodDiagrams } from './shoboKozodDiagrams';
 import { shoboKozokDiagrams } from './shoboKozokDiagrams';
 import { shoboJitsugiDiagrams } from './shoboJitsugiDiagrams';
+import { concreteZairyoDiagrams } from './concreteZairyoDiagrams';
+import { concreteHaigoDiagrams } from './concreteHaigoDiagrams';
+import { concreteSeizoDiagrams } from './concreteSeizoDiagrams';
+import { concreteSekouDiagrams } from './concreteSekouDiagrams';
+import { concreteKakushuDiagrams } from './concreteKakushuDiagrams';
+import { concreteShindanDiagrams } from './concreteShindanDiagrams';
 
 const GasSteps = Steps;
 
@@ -1750,6 +1756,14 @@ const REGISTRY: Record<string, () => React.ReactNode> = {
   ...shoboKozodDiagrams,
   ...shoboKozokDiagrams,
   ...shoboJitsugiDiagrams,
+
+  // ===== コンクリート技士・診断士 =====
+  ...concreteZairyoDiagrams,
+  ...concreteHaigoDiagrams,
+  ...concreteSeizoDiagrams,
+  ...concreteSekouDiagrams,
+  ...concreteKakushuDiagrams,
+  ...concreteShindanDiagrams,
 };
 
 export function getDiagram(questionId: string): React.ReactNode | null {
